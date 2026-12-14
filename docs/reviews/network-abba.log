@@ -1,0 +1,4 @@
+net=0 seconds=30.011 updates=30 valid=0 cpu_ms=15.625 system_pct=0.00434 logical=12 cycles=38674788 avg_ws_B=11811908 avg_private_B=1951334 gdi=2 user=2
+net=1 seconds=29.992 updates=30 valid=30 cpu_ms=31.250 system_pct=0.00868 logical=12 cycles=70512494 avg_ws_B=12843827 avg_private_B=2265224 gdi=2 user=2
+net=1 seconds=29.988 updates=30 valid=30 cpu_ms=46.875 system_pct=0.01303 logical=12 cycles=105371381 avg_ws_B=12764091 avg_private_B=2243788 gdi=2 user=2
+net=0 seconds=30.007 updates=30 valid=0 cpu_ms=0.000 system_pct=0.00000 logical=12 cycles=41041727 avg_ws_B=11761664 avg_private_B=1948467 gdi=2 user=2

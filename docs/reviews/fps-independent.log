@@ -1,0 +1,66 @@
+D3D11 test pid=25508
+DXGI id=55 session=FrameViewService mode=800100 eventsLost=3516386 buffersLost=0 free=13/25
+DXGI id=58 session=RzPresentMon mode=400100 eventsLost=274724413 buffersLost=0 free=24/24
+DxgKrnl id=12 session=EventLog-System mode=98800180 eventsLost=0 buffersLost=0 free=1/2
+DxgKrnl id=7 session=DiagLog mode=10800180 eventsLost=0 buffersLost=0 free=2/2
+DxgKrnl id=55 session=FrameViewService mode=800100 eventsLost=3516386 buffersLost=0 free=13/25
+DxgKrnl id=58 session=RzPresentMon mode=400100 eventsLost=274724413 buffersLost=0 free=24/24
+StartTraceW=0 flags=0x8400100 KB=64 clock=1
+register=0 enable_marker=0 active=1 written=16 writeError=0 enable_dxgi=0 process=0 stop=0
+raw start=309 stop=310 marker=16 other=0 lost=0 bufferLost=0 buffersWritten=24 callbacks=24
+StartTraceW=0 flags=0x400100 KB=64 clock=1
+register=0 enable_marker=0 active=1 written=16 writeError=0 enable_dxgi=0 process=0 stop=0
+raw start=0 stop=0 marker=16 other=1 lost=502 bufferLost=0 buffersWritten=24 callbacks=11
+StartTraceW=0 flags=0x8400100 KB=64 clock=1
+register=0 enable_marker=0 active=1 written=16 writeError=0 enable_dxgi=0 process=0 stop=0
+raw start=173 stop=173 marker=16 other=0 lost=0 bufferLost=0 buffersWritten=24 callbacks=24
+DXGI id=55 session=FrameViewService mode=800100 eventsLost=3560442 buffersLost=0 free=13/25
+DXGI id=58 session=RzPresentMon mode=400100 eventsLost=274768883 buffersLost=0 free=24/24
+DxgKrnl id=12 session=EventLog-System mode=98800180 eventsLost=0 buffersLost=0 free=2/2
+DxgKrnl id=7 session=DiagLog mode=10800180 eventsLost=0 buffersLost=0 free=2/2
+DxgKrnl id=55 session=FrameViewService mode=800100 eventsLost=3560442 buffersLost=0 free=13/25
+DxgKrnl id=58 session=RzPresentMon mode=400100 eventsLost=274768883 buffersLost=0 free=24/24
+Testing product with independent ETW sessions
+mode=1 Frames.start=0
+t=0.5 fps=-1.0 buffers=256 lost=0/0/0 batch=0 等待明确的应用帧标记
+t=1.0 fps=-1.0 buffers=256 lost=0/0/0 batch=0 等待明确的应用帧标记
+t=1.5 fps=-1.0 buffers=256 lost=0/0/0 batch=151 事件缺失或乱序，重新统计
+t=2.0 fps=-1.0 buffers=256 lost=0/0/0 batch=126 缺少应用帧类型标记
+t=2.5 fps=-1.0 buffers=256 lost=0/0/0 batch=0 等待明确的应用帧标记
+t=3.0 fps=-1.0 buffers=256 lost=0/0/0 batch=135 缺少应用帧类型标记
+t=3.5 fps=-1.0 buffers=256 lost=0/0/0 batch=0 等待明确的应用帧标记
+t=4.0 fps=-1.0 buffers=256 lost=0/0/0 batch=55 缺少应用帧类型标记
+t=4.5 fps=-1.0 buffers=256 lost=0/0/0 batch=0 等待明确的应用帧标记
+t=5.0 fps=-1.0 buffers=256 lost=0/0/0 batch=103 缺少应用帧类型标记
+t=5.5 fps=-1.0 buffers=256 lost=0/0/0 batch=0 等待明确的应用帧标记
+mode=0 Frames.start=0
+t=0.5 fps=-1.0 buffers=256 lost=0/0/0 batch=0 等待有效帧或唯一主交换链
+t=1.0 fps=-1.0 buffers=256 lost=0/0/0 batch=32 事件缺失或乱序，重新统计
+t=1.5 fps=-1.0 buffers=256 lost=0/0/0 batch=0 等待有效帧或唯一主交换链
+t=2.0 fps=6.7 buffers=256 lost=0/0/0 batch=33 PresentMon · 正在采集
+t=2.5 fps=6.7 buffers=256 lost=0/0/0 batch=0 PresentMon · 正在采集
+t=3.0 fps=2.7 buffers=256 lost=0/0/0 batch=46 PresentMon · 正在采集
+t=3.5 fps=2.7 buffers=256 lost=0/0/0 batch=0 PresentMon · 正在采集
+t=4.0 fps=13.4 buffers=256 lost=0/0/0 batch=58 PresentMon · 正在采集
+t=4.5 fps=13.4 buffers=256 lost=0/0/0 batch=0 PresentMon · 正在采集
+t=5.0 fps=23.2 buffers=256 lost=0/0/0 batch=63 PresentMon · 正在采集
+t=5.5 fps=23.2 buffers=256 lost=0/0/0 batch=0 PresentMon · 正在采集
+mode=2 Frames.start=0
+t=0.5 fps=-1.0 buffers=256 lost=0/0/0 batch=0 等待有效帧或唯一主交换链
+t=1.0 fps=-1.0 buffers=256 lost=0/0/0 batch=12 事件缺失或乱序，重新统计
+t=1.5 fps=-1.0 buffers=256 lost=0/0/0 batch=0 等待有效帧或唯一主交换链
+t=2.0 fps=33.9 buffers=256 lost=0/0/0 batch=51 PresentMon · 正在采集
+t=2.5 fps=33.9 buffers=256 lost=0/0/0 batch=0 PresentMon · 正在采集
+t=3.0 fps=38.5 buffers=256 lost=0/0/0 batch=31 PresentMon · 正在采集
+t=3.5 fps=38.5 buffers=256 lost=0/0/0 batch=0 PresentMon · 正在采集
+t=4.0 fps=36.0 buffers=256 lost=0/0/0 batch=26 PresentMon · 正在采集
+t=4.5 fps=36.0 buffers=256 lost=0/0/0 batch=0 PresentMon · 正在采集
+t=5.0 fps=31.6 buffers=256 lost=0/0/0 batch=34 PresentMon · 正在采集
+t=5.5 fps=31.6 buffers=256 lost=0/0/0 batch=0 PresentMon · 正在采集
+DXGI id=55 session=FrameViewService mode=800100 eventsLost=3705509 buffersLost=0 free=13/25
+DXGI id=58 session=RzPresentMon mode=400100 eventsLost=274949831 buffersLost=0 free=24/24
+DxgKrnl id=12 session=EventLog-System mode=98800180 eventsLost=0 buffersLost=0 free=2/2
+DxgKrnl id=7 session=DiagLog mode=10800180 eventsLost=0 buffersLost=0 free=2/2
+DxgKrnl id=55 session=FrameViewService mode=800100 eventsLost=3705509 buffersLost=0 free=13/25
+DxgKrnl id=58 session=RzPresentMon mode=400100 eventsLost=274949831 buffersLost=0 free=24/24
+scene frames=1596 process exit=0

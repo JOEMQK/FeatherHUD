@@ -1,0 +1,50 @@
+D3D11 test pid=38888
+StartTraceW=0 flags=0x400100 KB=64 clock=1
+register=0 enable_marker=0 active=1 written=16 writeError=0 enable_dxgi=0 process=0 stop=0
+raw start=0 stop=0 marker=16 other=1 lost=616 bufferLost=0 buffersWritten=24 callbacks=9
+StartTraceW=0 flags=0x8400100 KB=64 clock=1
+register=0 enable_marker=0 active=1 written=16 writeError=0 enable_dxgi=0 process=0 stop=0
+raw start=182 stop=182 marker=16 other=0 lost=0 bufferLost=0 buffersWritten=23 callbacks=23
+StartTraceW=0 flags=0x10400100 KB=16 clock=1
+register=0 enable_marker=0 active=1 written=16 writeError=0 enable_dxgi=0 process=0 stop=0
+raw start=0 stop=0 marker=16 other=2 lost=128 bufferLost=0 buffersWritten=2 callbacks=2
+StartTraceW=0 flags=0x400100 KB=64 clock=2
+register=0 enable_marker=0 active=1 written=16 writeError=0 enable_dxgi=0 process=0 stop=0
+raw start=0 stop=0 marker=16 other=1 lost=120 bufferLost=0 buffersWritten=22 callbacks=9
+StartTraceW=0 flags=0x400100 KB=128 clock=1
+register=0 enable_marker=0 active=1 written=16 writeError=0 enable_dxgi=0 process=0 stop=0
+raw start=0 stop=0 marker=16 other=1 lost=122 bufferLost=0 buffersWritten=21 callbacks=11
+mode=1 Frames.start=0
+t=0.5 fps=-1.0 buffers=256 lost=4746/0/0 batch=0 事件缺失或乱序，重新统计
+t=1.0 fps=-1.0 buffers=256 lost=9027/0/0 batch=0 事件缺失或乱序，重新统计
+t=1.5 fps=-1.0 buffers=256 lost=14084/0/0 batch=0 事件缺失或乱序，重新统计
+t=2.0 fps=-1.0 buffers=256 lost=18677/0/0 batch=0 事件缺失或乱序，重新统计
+t=2.5 fps=-1.0 buffers=256 lost=22936/0/0 batch=0 事件缺失或乱序，重新统计
+t=3.0 fps=-1.0 buffers=256 lost=27549/0/0 batch=0 事件缺失或乱序，重新统计
+t=3.5 fps=-1.0 buffers=256 lost=31711/0/0 batch=0 事件缺失或乱序，重新统计
+t=4.0 fps=-1.0 buffers=256 lost=35820/0/0 batch=0 事件缺失或乱序，重新统计
+t=4.5 fps=-1.0 buffers=256 lost=39710/0/0 batch=0 事件缺失或乱序，重新统计
+t=5.0 fps=-1.0 buffers=256 lost=42869/0/0 batch=0 5 秒无帧，已停止。切换窗口或重试
+mode=0 Frames.start=0
+t=0.5 fps=-1.0 buffers=256 lost=2968/0/0 batch=0 事件缺失或乱序，重新统计
+t=1.0 fps=-1.0 buffers=256 lost=5956/0/0 batch=0 事件缺失或乱序，重新统计
+t=1.5 fps=-1.0 buffers=256 lost=9444/0/0 batch=0 事件缺失或乱序，重新统计
+t=2.0 fps=-1.0 buffers=256 lost=13103/0/0 batch=0 事件缺失或乱序，重新统计
+t=2.5 fps=-1.0 buffers=256 lost=16199/0/0 batch=0 事件缺失或乱序，重新统计
+t=3.0 fps=-1.0 buffers=256 lost=18646/0/0 batch=0 事件缺失或乱序，重新统计
+t=3.5 fps=-1.0 buffers=256 lost=22024/0/0 batch=0 事件缺失或乱序，重新统计
+t=4.0 fps=-1.0 buffers=256 lost=24830/0/0 batch=0 事件缺失或乱序，重新统计
+t=4.5 fps=-1.0 buffers=256 lost=27721/0/0 batch=0 事件缺失或乱序，重新统计
+t=5.0 fps=-1.0 buffers=256 lost=31377/0/0 batch=0 5 秒无帧，已停止。切换窗口或重试
+mode=2 Frames.start=0
+t=0.5 fps=-1.0 buffers=256 lost=248/0/0 batch=0 事件缺失或乱序，重新统计
+t=1.0 fps=-1.0 buffers=256 lost=512/0/0 batch=0 事件缺失或乱序，重新统计
+t=1.5 fps=-1.0 buffers=256 lost=786/0/0 batch=0 事件缺失或乱序，重新统计
+t=2.0 fps=-1.0 buffers=256 lost=1022/0/0 batch=0 事件缺失或乱序，重新统计
+t=2.5 fps=-1.0 buffers=256 lost=1208/0/0 batch=0 事件缺失或乱序，重新统计
+t=3.0 fps=-1.0 buffers=256 lost=1329/0/0 batch=0 事件缺失或乱序，重新统计
+t=3.5 fps=-1.0 buffers=256 lost=1460/0/0 batch=0 事件缺失或乱序，重新统计
+t=4.0 fps=-1.0 buffers=256 lost=1603/0/0 batch=0 事件缺失或乱序，重新统计
+t=4.5 fps=-1.0 buffers=256 lost=1794/0/0 batch=0 事件缺失或乱序，重新统计
+t=5.0 fps=-1.0 buffers=256 lost=1945/0/0 batch=0 5 秒无帧，已停止。切换窗口或重试
+scene frames=1598 process exit=0

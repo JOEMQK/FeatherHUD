@@ -1,0 +1,19 @@
+warmup 0.01 pid=35280 fps=-1.0 buffers=0 errors=0 lost=0/0/0 batch=0 used=0 等待帧事件
+warmup 0.50 pid=35280 fps=-1.0 buffers=256 errors=6224 lost=6224/0/0 batch=0 used=12 事件缺失或乱序，重新统计
+warmup 1.02 pid=35280 fps=-1.0 buffers=256 errors=12610 lost=12610/0/0 batch=0 used=12 事件缺失或乱序，重新统计
+warmup 1.52 pid=35280 fps=-1.0 buffers=256 errors=18910 lost=18910/0/0 batch=0 used=12 事件缺失或乱序，重新统计
+warmup 2.00 pid=35280 fps=-1.0 buffers=256 errors=18910 lost=18910/0/0 batch=0 used=12 事件缺失或乱序，重新统计
+warmup 2.05 pid=35280 fps=-1.0 buffers=256 errors=25405 lost=25405/0/0 batch=0 used=7 事件缺失或乱序，重新统计
+warmup 2.56 pid=35280 fps=-1.0 buffers=256 errors=31945 lost=31945/0/0 batch=0 used=12 事件缺失或乱序，重新统计
+warmup 3.01 pid=35280 fps=-1.0 buffers=256 errors=31945 lost=31945/0/0 batch=0 used=12 事件缺失或乱序，重新统计
+warmup 3.07 pid=35280 fps=-1.0 buffers=256 errors=38701 lost=38701/0/0 batch=0 used=12 事件缺失或乱序，重新统计
+warmup 3.58 pid=35280 fps=-1.0 buffers=256 errors=45300 lost=45300/0/0 batch=0 used=12 事件缺失或乱序，重新统计
+warmup 4.02 pid=35280 fps=-1.0 buffers=256 errors=45300 lost=45300/0/0 batch=0 used=12 事件缺失或乱序，重新统计
+warmup 4.09 pid=35280 fps=-1.0 buffers=256 errors=52141 lost=52141/0/0 batch=0 used=12 事件缺失或乱序，重新统计
+warmup 4.60 pid=35280 fps=-1.0 buffers=256 errors=58761 lost=58761/0/0 batch=0 used=12 事件缺失或乱序，重新统计
+warmup 5.02 pid=35280 fps=-1.0 buffers=256 errors=58761 lost=58761/0/0 batch=0 used=12 事件缺失或乱序，重新统计
+warmup 5.11 pid=35280 fps=-1.0 buffers=0 errors=65351 lost=65351/0/0 batch=0 used=11 5 秒无帧，已停止。切换窗口或重试
+warmup 6.02 pid=35280 fps=-1.0 buffers=0 errors=65351 lost=65351/0/0 batch=0 used=11 5 秒无帧，已停止。切换窗口或重试
+warmup 7.02 pid=35280 fps=-1.0 buffers=0 errors=65351 lost=65351/0/0 batch=0 used=11 5 秒无帧，已停止。切换窗口或重试
+warmup 8.00 pid=35280 fps=-1.0 buffers=0 errors=65351 lost=65351/0/0 batch=0 used=11 5 秒无帧，已停止。切换窗口或重试
+warmup 9.01 pid=35280 fps=-1.0 buffers=0 errors=65351 lost=65351/0/0 batch=0 used=11 5 秒无帧，已停止。切换窗口或重试

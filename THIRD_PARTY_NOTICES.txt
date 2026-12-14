@@ -1,0 +1,24 @@
+FeatherHUD incorporates PresentMon v2.6.1 (PresentData and portions of CommonUtilities).
+https://github.com/GameTechDev/PresentMon/tree/95d0312ab564d89f4b98278a3501ba347259f6cb
+Copyright (C) 2017-2026 Intel Corporation
+Copyright (c) 2025 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+MIT License. See the accompanying PresentMon-LICENSE.txt for the complete terms.
+
+PawnIO.Modules 0.2.12 - IntelMSR.bin and AMDFamily17.bin
+https://github.com/namazso/PawnIO.Modules/releases/tag/0.2.12
+Copyright (C) 2025 namazso <admin@namazso.eu>
+Unmodified signed module binaries, LGPL-2.1-or-later. See PawnIO-Modules-LICENSE.txt.
+Corresponding module sources, header notices and build instructions are included in
+PawnIO.Modules-0.2.12. The modules are loaded as separate files. Their license
+permits modification and reverse engineering for debugging such changes.
+The official driver requires a valid module signature. This test build also pins
+the audited hashes. Rebuilding FeatherSensors requires the project source, MSVC
+and the Windows SDK. Updated signed modules require reviewed pins in
+src/pawn_sampler.hpp and cmake/PawnIO.cmake. No private signing keys are supplied.
+
+The separately installed PawnIO driver (GPL-2.0-or-later with exception) and
+PawnIOLib (LGPL-2.1-or-later) are obtained independently from https://pawnio.eu/.
+The project does not distribute the installer or those two binaries.
+LibreHardwareMonitor v0.9.6 was consulted for register and sensor semantics.
+Its managed runtime and code are not included. HWiNFO is an optional external
+source and is not part of this package.
