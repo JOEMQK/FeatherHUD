@@ -1,6 +1,6 @@
 # FeatherHUD 0.5 · Windows x64 本地验证版
 
-解压完整目录，双击 `FeatherHUD.exe`。主程序以当前账户运行，不自动安装驱动或请求提权。默认主屏顶部单行显示。首测平台为 Windows 11 x64，Windows 10 22H2 x64 仍待验证。缺少系统 DXCore 组件的旧系统不可用。
+解压完整目录，双击 `FeatherHUD.exe`。主程序以当前账户运行，不自动安装驱动或请求提权。默认主屏顶部单行显示。目标平台为 Windows 11 x64，Windows 10 22H2 x64 仍待验证。缺少系统 DXCore 组件的旧系统不可用。
 
 ## 网络监控
 
@@ -14,7 +14,7 @@
 
 ## CPU 温度
 
-1. 需要 [PawnIO 官方受限版](https://github.com/namazso/PawnIO.Setup/releases/tag/2.2.0) 2.2.0 x64，驱动与配套库由官方安装器单独安装。本次开发机已安装。不要安装 Unrestricted 版本，遇到安全策略阻止时保留原设置。其他指标可独立使用。
+1. 需要 [PawnIO 官方受限版](https://github.com/namazso/PawnIO.Setup/releases/tag/2.2.0) 2.2.0 x64，驱动与配套库由官方安装器单独安装。不要安装 Unrestricted 版本，遇到安全策略阻止时保留原设置。其他指标可独立使用。
 2. 确认使用可信的完整目录，保留 `FeatherSensors.exe` 和两个 `.bin` 文件。托盘 **F → CPU 温度来源 → 启动 PawnIO 助手…**，在 UAC 中确认同目录的助手。当前助手是本地未签名构建。每次启动时都需主动授权一次。未授权时显示“待授权”。不要以管理员身份运行整个 HUD。
 3. 选择“采集状态…”检查来源、CPUID 和读数。采集约每 2 秒一次。输入异常、驱动或模块不匹配时缺失，不会切换来源。隐藏和暂停时停止传感器请求，助手保留等待。关闭 CPU 温度、切换来源或退出结束助手。恢复温度时可从菜单再次启动。
 4. 程序不会卸载 PawnIO。它是系统共享内核组件，如需卸载应确认没有其他应用依赖后，通过 Windows 已安装的应用卸载。
@@ -44,7 +44,7 @@
 | GPU Max | 所选显卡最忙引擎的区间忙碌率，覆盖全机使用该卡的进程 |
 | GPU °C | WDDM 报告的主温度，可能缺失，不能当作热点温度 |
 | CPU | 系统 CPU 非空闲时间占比。多处理器组暂不提供 |
-| CPU Pkg | Intel 封装温度，PawnIO 路径已实测 i5-12400F |
+| CPU Pkg | Intel 封装温度，PawnIO 路径已实测 |
 | CPU Tctl | 部分 AMD Ryzen 的控制温度，尚未在实机验证。不能作为 Tdie |
 | CPU Die | 可选 HWiNFO 来源明确提供的 AMD CPU Die (average) |
 | RAM | 整机物理内存使用率，按（总量 − 可用量）÷ 总量计算，四舍五入显示为整数百分比 |
@@ -63,6 +63,6 @@
 .\tools\build.ps1 -Package
 ```
 
-也可依次执行 `cmake --preset release`、`cmake --build --preset release`、`ctest --preset release`。当前开发机有本地缓存时，可使用 `.\tools\build.ps1 -LocalTools -Package`。本地工具选项只使用工作区已有的工具，不会安装软件。产物在 `out\release`，打包文件在 `out\FeatherHUD-x64.zip`。
+也可依次执行 `cmake --preset release`、`cmake --build --preset release`、`ctest --preset release`。若工作区已具备本地工具缓存，可使用 `.\tools\build.ps1 -LocalTools -Package`。本地工具选项只使用工作区已有的工具，不会安装软件。产物在 `out\release`，打包文件在 `out\FeatherHUD-x64.zip`。
 
 首次配置按 `cmake/PresentData.cmake` 和 `cmake/PawnIO.cmake` 固定的 SHA-256 获取 PresentMon 源码、官方签名模块和对应源码。运行时不需要联网。构建脚本支持 `-BuildName v0.4-release`，可避免覆盖运行中的旧版。安装器、驱动、配套 DLL 和测试程序均不进入压缩包。仅供本地验证，对外发布前还需完成许可及签名审查。技术依据和测试边界见源码树的 `docs/CPU_TEMPERATURE.md`。
