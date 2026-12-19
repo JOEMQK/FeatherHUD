@@ -1,4 +1,4 @@
-# FeatherHUD 0.5 · Windows x64 本地验证版
+# FeatherHUD V1.0 · Windows x64 本地验证版
 
 解压完整目录，双击 `FeatherHUD.exe`。主程序以当前账户运行，不自动安装驱动或请求提权。默认主屏顶部单行显示。目标平台为 Windows 11 x64，Windows 10 22H2 x64 仍待验证。缺少系统 DXCore 组件的旧系统不可用。
 

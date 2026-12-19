@@ -87,7 +87,7 @@ void SettingsWindow::draw(HDC target) {
     text(dc,16,13,26,26,L"F",green,14,FW_BOLD,DT_CENTER);
     text(dc,52,0,130,52,L"FeatherHUD",white,17,FW_BOLD);
     text(dc,180,0,120,52,L"性能监控",muted,13);
-    text(dc,803,0,60,52,L"v0.5",muted,12);
+    text(dc,803,0,60,52,L"V1.0",muted,12);
     text(dc,912,0,40,52,L"×",white,20,FW_NORMAL,DT_CENTER);
     text(dc,22,72,100,20,L"设置",muted,11,FW_SEMIBOLD);
     fill(dc,14,networkPage?145:99,168,40,RGB(34,55,47));

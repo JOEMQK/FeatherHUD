@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.25)
-project(FeatherHUD VERSION 0.5.0 LANGUAGES CXX)
+project(FeatherHUD VERSION 1.0.0 LANGUAGES CXX)
 if(NOT MSVC OR NOT CMAKE_SIZEOF_VOID_P EQUAL 8)
   message(FATAL_ERROR "FeatherHUD requires MSVC x64")
 endif()

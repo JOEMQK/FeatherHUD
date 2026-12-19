@@ -223,7 +223,7 @@ struct App {
         persist();
     }
     void status() {
-        std::wstring msg=L"FeatherHUD  0.5   ·   x64\n\n";
+        std::wstring msg=L"FeatherHUD  V1.0   ·   x64\n\n";
         if (!active()) msg+=L"采集已停止\n";
         msg+=L"FPS   "+s.frameStatus+L"\n目标 PID   "+std::to_wstring(s.pid);
         msg+=L"\n交换链   "+std::to_wstring(s.chain)+L"    PresentMode   "+std::to_wstring(s.presentMode);
